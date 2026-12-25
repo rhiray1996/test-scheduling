@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" width="640" height="186" role="img" aria-label="The fast method is often already the best possible. Heuristic proven best: 83, Solver saved one car: 29, Not settled in time: 8" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="0" y="22" font-size="19" font-weight="600" fill="#191919">The fast method is often already the best possible</text>
+<text x="0" y="46" font-size="15" fill="#59636e">Outcome on 120 made-up plans</text>
+<text x="256" y="86" text-anchor="end" font-size="16" font-weight="600" fill="#191919">Heuristic proven best</text>
+<path d="M268 68H478.4a4 4 0 0 1 4 4V88a4 4 0 0 1 -4 4H268z" fill="#257de0"/>
+<text x="490.4" y="86" font-size="16" font-weight="600" fill="#191919">83</text>
+<text x="256" y="124" text-anchor="end" font-size="16" fill="#191919">Solver saved one car</text>
+<path d="M268 106H338.9a4 4 0 0 1 4 4V126a4 4 0 0 1 -4 4H268z" fill="#9aa4af"/>
+<text x="350.9" y="124" font-size="16" fill="#191919">29</text>
+<text x="256" y="162" text-anchor="end" font-size="16" fill="#191919">Not settled in time</text>
+<path d="M268 144H284.7a4 4 0 0 1 4 4V164a4 4 0 0 1 -4 4H268z" fill="#9aa4af"/>
+<text x="296.7" y="162" font-size="16" fill="#191919">8</text>
+<path d="M268 62V176" stroke="#d1d9e0"/>
+</svg>
